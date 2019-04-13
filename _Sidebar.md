@@ -18,7 +18,7 @@
 
 ## 高级配置
 
-* [使用基于 Json 的配置文件全局控制组件的集成](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [使用一种基于 Json 方式的配置文件来全局控制组件的集成](https://github.com/RockyQu/ComponentFrames/wiki/)
 
 ## 混淆配置
 
