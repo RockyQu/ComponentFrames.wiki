@@ -8,12 +8,12 @@
     * [业务组件](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [功能组件](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [基础组件](https://github.com/RockyQu/ComponentFrames/wiki/)
-* [选择一款合适的路由](https://github.com/RockyQu/ComponentFrames/wiki/)
-    * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [配置](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [组件调试开关](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [组件模式控制](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [路由地址管理](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [选择一款合适的路由](https://github.com/RockyQu/ComponentFrames/wiki/)
+    * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [组件的通信](https://github.com/RockyQu/ComponentFrames/wiki/)
 
 ## 高级配置
