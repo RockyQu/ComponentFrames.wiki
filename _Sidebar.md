@@ -1,8 +1,8 @@
 ## 基础入门
 
 * [哪些项目可以引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/)
-* [模块化与组件化的区别](https://github.com/RockyQu/ComponentFrames/wiki/)
-* [模块化与组件化区别](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [模块化、组件化、插件化的区别](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [哪些项目可以引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [构成](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [主工程](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [业务组件](https://github.com/RockyQu/ComponentFrames/wiki/)
@@ -10,12 +10,12 @@
     * [基础组件](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [选择一款合适的路由](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
-* [选择一款合适的路由](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [配置](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
 
 ## 组件通信
 
-* [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [业务组件的通信](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [2.0 Migration Guide](https://github.com/RockyQu/ComponentFrames/wiki/)
 
 ## 混淆配置
