@@ -1,7 +1,7 @@
 ## 基础入门
 
-* [模块化、组件化、插件化的区别](https://github.com/RockyQu/ComponentFrames/wiki/)
-* [哪些项目需要引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [模块化、组件化的区别](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [解决了哪些问题](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [哪些项目可以引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [构成](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [主工程](https://github.com/RockyQu/ComponentFrames/wiki/)
@@ -15,6 +15,10 @@
     * [组件模式控制](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [路由地址管理](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [组件的通信](https://github.com/RockyQu/ComponentFrames/wiki/)
+
+## 高级配置
+
+* [使用基于 Json 的配置文件全局控制组件的集成](https://github.com/RockyQu/ComponentFrames/wiki/)
 
 ## 混淆配置
 
