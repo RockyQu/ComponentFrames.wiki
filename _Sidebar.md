@@ -1,8 +1,9 @@
 ## 基础入门
 
-* [模块化、组件化的区别](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [曾经所使用的一些开发模式的演变](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [解决了哪些问题](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [哪些项目可以引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/)
+
 * [构成](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [主工程](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [业务组件](https://github.com/RockyQu/ComponentFrames/wiki/)
