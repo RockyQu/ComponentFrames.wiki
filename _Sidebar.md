@@ -18,11 +18,11 @@
 
 ## 高级配置
 
-* [使用一种基于 Json 方式的配置文件来全局控制组件的调试与集成](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [使用一种基于 Json 方式的配置文件来全局控制组件的调试与集成](https://github.com/RockyQu/ComponentFrames/wiki/%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
 
 ## 混淆配置
 
-* [Proguard](https://github.com/RockyQu/ComponentFrames/wiki/)
+* [Proguard](https://github.com/RockyQu/ComponentFrames/wiki/%E6%B7%B7%E6%B7%86%E9%85%8D%E7%BD%AE)
 
 ## 常见问题
 
