@@ -1,7 +1,7 @@
 ## 基础入门
 
 * [曾经所使用的一些开发模式的演变](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#曾经所使用的一些开发模式的演变)
-* [组件化解决了哪些问题](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件化解决了哪些问题)
+* [我们遇到的一些问题](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#我们遇到的一些问题)
 * [哪些项目需要引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#哪些项目需要引入组件化)
 * [构成](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#构成)
     * [主工程](https://github.com/RockyQu/ComponentFrames/wiki/)
