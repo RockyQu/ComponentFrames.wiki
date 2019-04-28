@@ -2,7 +2,7 @@
 
 * [曾经所使用的一些开发模式的演变](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#曾经所使用的一些开发模式的演变)
 * [我们遇到的一些问题](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#我们遇到的一些问题)
-* [哪些项目需要引入组件化](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#哪些项目需要引入组件化)
+* [以横向划分模块、纵向划分层次的架构思想来思考组件化模式](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#以横向划分模块、纵向划分层次的架构思想来思考组件化模式)
 * [构成](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#构成)
     * [主工程](https://github.com/RockyQu/ComponentFrames/wiki/)
     * [业务组件](https://github.com/RockyQu/ComponentFrames/wiki/)
