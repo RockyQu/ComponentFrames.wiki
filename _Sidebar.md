@@ -15,10 +15,6 @@
     * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [组件的通信](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件的通信)
 
-## 高级配置
-
-* [使用一种基于 Json 方式的配置文件来全局控制组件的调试与集成](https://github.com/RockyQu/ComponentFrames/wiki/%E9%AB%98%E7%BA%A7%E9%85%8D%E7%BD%AE)
-
 ## 混淆配置
 
 * [Proguard](https://github.com/RockyQu/ComponentFrames/wiki/%E6%B7%B7%E6%B7%86%E9%85%8D%E7%BD%AE)
