@@ -10,7 +10,7 @@
 * [配置流程](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#配置流程)
     * [组件调试开关](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件调试开关)
     * [组件模式控制](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件模式控制)
-    * [Manifest&nbsp;管理](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#Manifest管理)
+    * [Manifest 管理](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#Manifest&nbsp;管理)
 * [选择一款合适的路由](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#选择一款合适的路由)
     * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
 * [组件的通信](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件的通信)
