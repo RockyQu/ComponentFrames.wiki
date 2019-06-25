@@ -12,8 +12,6 @@
     * [组件模式控制](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件模式控制)
     * [Manifest 管理](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件模式控制)
 * [选择一款合适的路由](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#选择一款合适的路由)
-    * [ARouter](https://github.com/RockyQu/ComponentFrames/wiki/)
-* [组件的通信](https://github.com/RockyQu/ComponentFrames/wiki/%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8#组件的通信)
 
 ## 混淆配置
 
