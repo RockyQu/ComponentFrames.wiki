@@ -24,9 +24,9 @@
 * [版本统一管理](https://github.com/RockyQu/ComponentFrames/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#版本统一管理)
 
 ## 应用实例
-* [基本操作](https://github.com/RockyQu/ComponentFrames/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#版本统一管理)
-* [进阶用法](https://github.com/RockyQu/ComponentFrames/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#版本统一管理)
-* [应用实例](https://github.com/RockyQu/ComponentFrames/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#版本统一管理)
+* [基本操作](https://github.com/RockyQu/ComponentFrames/wiki/%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B#基本操作)
+* [进阶用法](https://github.com/RockyQu/ComponentFrames/wiki/%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B#进阶用法)
+* [应用实例](https://github.com/RockyQu/ComponentFrames/wiki/%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B#应用实例)
 
 ## 路由原理
 * [ARouter 原理及源码分析详解](https://github.com/RockyQu/ComponentFrames/)
