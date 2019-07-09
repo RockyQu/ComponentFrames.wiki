@@ -29,4 +29,4 @@
 * [应用实例](https://github.com/RockyQu/ComponentFrames/wiki/%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B#应用实例)
 
 ## 路由原理
-* [ARouter 原理及源码分析详解](https://github.com/RockyQu/ComponentFrames/)
+* [ARouter 原理及源码分析详解](https://github.com/RockyQu/ComponentFrames/wiki/%E8%B7%AF%E7%94%B1%E5%8E%9F%E7%90%86)
